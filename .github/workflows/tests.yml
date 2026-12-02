@@ -1,0 +1,25 @@
+name: Tests (manual, GPU runner)
+
+# GitHub-hosted runners have no NVIDIA GPU. This workflow is intentionally
+# manual: run it on a self-hosted GPU runner or use the CPU-only checks in CI.
+on:
+  workflow_dispatch:
+    inputs:
+      pytest_args:
+        description: "pytest selector"
+        required: false
+        default: "-q"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: [self-hosted, gpu]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Sync
+        run: uv sync --group dev --group render
+      - name: Pytest
+        run: env -u PYTHONPATH uv run pytest ${{ inputs.pytest_args }}

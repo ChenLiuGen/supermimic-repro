@@ -1,0 +1,51 @@
+name: Bug report
+description: Something does not run as documented
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please include enough context to reproduce.
+        Do **not** paste tokens, private paths or full datasets.
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS, GPU, driver, Python, torch, mujoco, mjlab commit
+      placeholder: "Ubuntu 24.04, RTX 4090, driver 580, Python 3.12, torch 2.14.1+cu130, mjlab 8bb2bc9"
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command
+      description: The exact command you ran
+      render: bash
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / traceback
+      render: text
+  - type: input
+    id: data
+    attributes:
+      label: Data / checkpoint version
+      description: dataset, clip count, checkpoint iteration
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues
+          required: true
+        - label: I removed tokens/private paths from logs
+          required: true

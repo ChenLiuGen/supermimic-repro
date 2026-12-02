@@ -1,0 +1,40 @@
+{
+  "checkpoint": "weights/policy_getup_260k.pt",
+  "npz": "data/npz/bones_seed_g1/combined_demo.npz",
+  "fps": 25,
+  "segments": [
+    {
+      "name": "Walk + 90 deg turn",
+      "start": 0,
+      "steps": 1500,
+      "rendered_frames": 750,
+      "mean_root_error_m": 0.06487581210744046,
+      "final_root_error_m": 0.029829591265673458
+    },
+    {
+      "name": "Jog",
+      "start": 3373,
+      "steps": 180,
+      "rendered_frames": 90,
+      "mean_root_error_m": 0.10461013770650705,
+      "final_root_error_m": 0.2317850669095082
+    },
+    {
+      "name": "Dance",
+      "start": 3731,
+      "steps": 220,
+      "rendered_frames": 110,
+      "mean_root_error_m": 0.03531017546911051,
+      "final_root_error_m": 0.10891794782545644
+    },
+    {
+      "name": "Jump",
+      "start": 4193,
+      "steps": 800,
+      "rendered_frames": 400,
+      "mean_root_error_m": 0.06892783006690029,
+      "final_root_error_m": 0.12173135211065268
+    }
+  ],
+  "elapsed_s": 333.9
+}

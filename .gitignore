@@ -1,0 +1,60 @@
+# ---- datasets / training artifacts (reproducible, never commit) ----
+data/
+logs/
+results/
+checkpoints/
+wandb/
+*.tar
+*.tar.part_*
+*.npz
+*.pt
+!weights/*.pt
+!docs/assets/*.pt
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyright/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+build/
+dist/
+*.whl
+*.so
+
+# ---- local caches (this project pins uv/torch/warp caches into the workspace) ----
+.uv-cache/
+.uv-python/
+.torch_cache/
+.warp_cache/
+.wandb/
+
+# ---- editor / OS ----
+.idea/
+.vscode/
+.DS_Store
+*.log
+MUJOCO_LOG.TXT
+scratch/
+
+# ---- secrets ----
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# docs are the main deliverable: do not ignore docs/.

@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Lint (ruff)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: ruff check
+        run: uvx ruff@0.11.0 check .
+      - name: ruff format check
+        run: uvx ruff@0.11.0 format --check .
+
+  sanitize:
+    name: Sensitive-info scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scan for paths, tokens and private data
+        run: python scripts/check_sensitive.py --root .
+
+  docs:
+    name: Docs sanity
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check README placeholders and required files
+        run: |
+          test -f README.md
+          test -f README.zh-CN.md
+          test -f LICENSE
+          test -f NOTICE
+          test -f docs/index.md
+          test -f weights/policy_getup_260k.pt
+          test -f docs/assets/combined_actions.gif
+          if grep -R "YOUR_GITHUB_USER" README.md | grep -v "github.com/YOUR_GITHUB_USER"; then
+            echo "replace the placeholder before releasing"; exit 1;
+          fi
+          echo "docs OK"

@@ -1,0 +1,54 @@
+# Third-party notices
+
+This repository contains original code released under the MIT License (see
+`LICENSE`). It builds on, and is inspired by, the following projects and data.
+The notices below are informational; they do not change the license of this
+repository's original code.
+
+## SuperMimic (paper and official code)
+
+- Paper: Qiayuan Liao, Yiyang Shao, Junfeng Long, Kevin Zakka, Roberto Horowitz,
+  Pieter Abbeel, Koushil Sreenath. *SuperMimic: Scaling Humanoid Whole-Body
+  Control with One Differentiable World Model.* CoRL 2026.
+  https://arxiv.org/abs/2610.28480
+- Official code: https://github.com/HybridRobotics/supermimic (Apache-2.0).
+
+This is an independent reproduction. It does not copy the official training
+loop; it re-implements the world model, imagination/BPTT trainer, motion
+library, reset sampler, state I/O, benchmark and get-up extension on top of
+mjlab. See `docs/01-overview.md` for the exact differences.
+
+## mjlab
+
+- https://github.com/mujocolab/mjlab (Apache-2.0)
+- The Unitree G1 MJCF, meshes and actuator parameters are loaded from mjlab's
+  `asset_zoo`. They are not redistributed separately in this repository.
+- mjlab is pinned to commit `8bb2bc9e187797689ec82c78c35019afd2fd0376`.
+
+## MuJoCo and MuJoCo Warp
+
+- https://github.com/google-deepmind/mujoco (Apache-2.0)
+- https://github.com/google-deepmind/mujoco_warp (Apache-2.0)
+
+## Unitree G1
+
+The G1 model is provided by Unitree / the mjlab asset zoo. Unitree and G1 are
+trademarks of their respective owners. This repository does not claim
+endorsement by Unitree.
+
+## BONES-SEED
+
+- Dataset: https://huggingface.co/datasets/bones-studio/seed
+- The dataset is **not** redistributed in this repository.
+- The released policy weights are trained on BONES-SEED data and are provided
+  for research use. Check the BONES-SEED terms before commercial use.
+
+## LAFAN1
+
+- LAFAN1 retargeted dataset: https://huggingface.co/datasets/lvhaidong/LAFAN1_Retargeting_Dataset
+- The dataset is **not** redistributed in this repository.
+
+## Image and video assets
+
+The demo video/GIF is rendered from the policy in this repository. It does not
+contain paper figures or third-party footage.

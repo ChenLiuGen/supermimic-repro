@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the SuperMimic paper and this reproduction."
+title: "SuperMimic Reproduction: G1 Whole-Body Tracking with a Differentiable World Model"
+type: software
+authors:
+  - name: "SuperMimic Reproduction Contributors"
+repository-code: "https://github.com/YOUR_GITHUB_USER/supermimic-repro"
+url: "https://github.com/YOUR_GITHUB_USER/supermimic-repro"
+license: MIT
+keywords:
+  - humanoid
+  - motion tracking
+  - reinforcement learning
+  - world model
+  - MuJoCo
+  - mjlab
+  - Unitree G1
+abstract: >-
+  Independent from-scratch reproduction of SuperMimic (arXiv:2610.28480):
+  a differentiable world model plus short-horizon BPTT actor-critic for
+  Unitree G1 whole-body motion tracking on mjlab / MuJoCo Warp.
+preferred-citation:
+  type: conference-paper
+  title: "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model"
+  authors:
+    - family-names: Liao
+      given-names: Qiayuan
+    - family-names: Shao
+      given-names: Yiyang
+    - family-names: Long
+      given-names: Junfeng
+    - family-names: Zakka
+      given-names: Kevin
+    - family-names: Horowitz
+      given-names: Roberto
+    - family-names: Abbeel
+      given-names: Pieter
+    - family-names: Sreenath
+      given-names: Koushil
+  conference:
+    name: "Conference on Robot Learning (CoRL)"
+  year: 2026
+  eprint: 2610.28480
+  archivePrefix: arXiv
+  url: "https://arxiv.org/abs/2610.28480"

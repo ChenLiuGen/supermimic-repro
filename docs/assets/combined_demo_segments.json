@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Walk + 90 deg turn",
+    "description": "Turn_Start_Walk_0090_001__A017  |  30 s excerpt",
+    "start": 0,
+    "steps": 1500,
+    "distance": 2.3
+  },
+  {
+    "name": "Jog",
+    "description": "jog_arc_cw_loop_001__A045  |  3.6 s excerpt",
+    "start": 3373,
+    "steps": 180,
+    "distance": 2.5
+  },
+  {
+    "name": "Dance",
+    "description": "dance_basic_chaines_180_R_fast_002__A307  |  4.4 s excerpt",
+    "start": 3731,
+    "steps": 220,
+    "distance": 2.5
+  },
+  {
+    "name": "Jump",
+    "description": "Jump_002__A017  |  16 s excerpt",
+    "start": 4193,
+    "steps": 800,
+    "distance": 2.8
+  }
+]
