@@ -33,7 +33,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 export PATH="$HOME/.local/bin:$PATH"
 
 # 2) 克隆并同步
-git clone https://github.com/YOUR_GITHUB_USER/supermimic-repro.git
+git clone https://github.com/ChenLiuGen/supermimic-repro.git
 cd supermimic-repro
 uv sync
 

@@ -48,7 +48,7 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USER/supermimic-repro.git
+git clone https://github.com/ChenLiuGen/supermimic-repro.git
 cd supermimic-repro
 uv sync
 uv sync --group render   # 可选：无 GPU 渲染 MP4/GIF

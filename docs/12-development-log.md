@@ -25,7 +25,7 @@
 | 5.1 | policy-only 导出 | ✅ | 35.6MB ×2 | `export_policy.py` |
 | 5.2 | 文档重组/脱敏 | ✅ | 本套 docs | 绝对路径/账号/硬件细节已清 |
 | 5.3 | 开源脚手架 | ✅ | LICENSE/NOTICE/CI/模板 | lint + sanitize 可跑 |
-| 5.4 | GitHub 发布 | ⬜ | remote/tag/release | 需替换 `YOUR_GITHUB_USER` 并 push |
+| 5.4 | GitHub 发布 | ⬜ | remote/tag/release | 账号已替换为 `ChenLiuGen`；待 push/tag/release |
 
 > 状态标记：✅ done / 🔄 doing / ⬜ todo / ⛔ blocked。每次完成一步更新本表 + commit。
 
@@ -146,7 +146,7 @@
 
 | 优先级 | 任务 | 预期收益 |
 |---|---|---|
-| P0 | 替换 `YOUR_GITHUB_USER`，push/tag/release | 可发布 |
+| P0 | push `opensource` + `v0.1.0`，建 Release/Pages | 可发布 |
 | P0 | 生成 GIF/海报，检查 README 链接 | 可传播 |
 | P1 | 用 `filter_bones_seed.py` 重训 12GB 对照 | 失败率下降 |
 | P1 | 实现 640 维 anchor 目标，做论文严格对照 | 口径一致 |

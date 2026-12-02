@@ -55,7 +55,7 @@ The 12 GB run is the main result of this repository: it reaches **0.874** on a f
 ### 1. Environment
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USER/supermimic-repro.git
+git clone https://github.com/ChenLiuGen/supermimic-repro.git
 cd supermimic-repro
 
 # Python 3.12 + locked CUDA build
@@ -211,7 +211,7 @@ If this repository helps your work, please cite the paper and this reproduction:
   title  = {SuperMimic Reproduction: G1 Whole-Body Tracking with a Differentiable World Model},
   author = {SuperMimic Reproduction Contributors},
   year   = {2026},
-  url    = {https://github.com/YOUR_GITHUB_USER/supermimic-repro}
+  url    = {https://github.com/ChenLiuGen/supermimic-repro}
 }
 ```
 

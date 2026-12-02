@@ -38,6 +38,11 @@ SKIP_DIRS = {
     ".torch_cache",
     ".warp_cache",
     "scratch",
+    # local reference clones / preview copies, not part of the release tree
+    "mjlab_research",
+    "supermimic",
+    "repro",
+    "release_preview",
 }
 SKIP_FILES = {"uv.lock", "package-lock.json", "pnpm-lock.yaml", "check_sensitive.py"}
 TEXT_SUFFIXES = {

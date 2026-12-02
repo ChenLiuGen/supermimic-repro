@@ -179,7 +179,7 @@ G1 人形机器人多组合动作跟踪：走→跑→舞→跳（MuJoCo 仿真�
 结果：12GB 单卡 / 256 环境 / 24h，2000 条 BONES-SEED 子集归一化回报 0.874；
 世界模型 8 步误差 0.004–0.005。
 
-代码/文档：https://github.com/YOUR_GITHUB_USER/supermimic-repro
+代码/文档：https://github.com/ChenLiuGen/supermimic-repro
 论文：https://arxiv.org/abs/2610.28480
 
 #人形机器人 #UnitreeG1 #强化学习 #MuJoCo #具身智能
@@ -195,7 +195,7 @@ G1 人形机器人多组合动作跟踪：走→跑→舞→跳（MuJoCo 仿真�
 **置顶评论**：
 
 ```text
-代码/权重/文档都在 GitHub：https://github.com/YOUR_GITHUB_USER/supermimic-repro
+代码/权重/文档都在 GitHub：https://github.com/ChenLiuGen/supermimic-repro
 视频对应的 checkpoint：weights/policy_getup_260k.pt（35.6MB）
 渲染脚本：scripts/render_rollout.py（CPU 即可，无需 GPU）
 ```

@@ -46,7 +46,7 @@ jobs:
           test -f docs/index.md
           test -f weights/policy_getup_260k.pt
           test -f docs/assets/combined_actions.gif
-          if grep -R "YOUR_GITHUB_USER" README.md | grep -v "github.com/YOUR_GITHUB_USER"; then
+          if grep -q "YOUR_GITHUB_USER" README.md; then
             echo "replace the placeholder before releasing"; exit 1;
           fi
           echo "docs OK"

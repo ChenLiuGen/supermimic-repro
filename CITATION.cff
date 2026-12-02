@@ -4,8 +4,8 @@ title: "SuperMimic Reproduction: G1 Whole-Body Tracking with a Differentiable Wo
 type: software
 authors:
   - name: "SuperMimic Reproduction Contributors"
-repository-code: "https://github.com/YOUR_GITHUB_USER/supermimic-repro"
-url: "https://github.com/YOUR_GITHUB_USER/supermimic-repro"
+repository-code: "https://github.com/ChenLiuGen/supermimic-repro"
+url: "https://github.com/ChenLiuGen/supermimic-repro"
 license: MIT
 keywords:
   - humanoid

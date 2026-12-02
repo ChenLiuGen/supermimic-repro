@@ -44,8 +44,8 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/YOUR_GITHUB_USER/supermimic-repro"
-Documentation = "https://github.com/YOUR_GITHUB_USER/supermimic-repro/tree/main/docs"
+Homepage = "https://github.com/ChenLiuGen/supermimic-repro"
+Documentation = "https://github.com/ChenLiuGen/supermimic-repro/tree/main/docs"
 Paper = "https://arxiv.org/abs/2610.28480"
 "Original code" = "https://github.com/HybridRobotics/supermimic"
 

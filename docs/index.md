@@ -54,7 +54,7 @@ Independent reproduction of [SuperMimic (arXiv:2610.28480)](https://arxiv.org/ab
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_GITHUB_USER/supermimic-repro.git
+git clone https://github.com/ChenLiuGen/supermimic-repro.git
 cd supermimic-repro
 uv sync
 uv sync --group render
@@ -86,4 +86,4 @@ MUJOCO_GL=egl uv run --group render python scripts/render_rollout.py \
 }
 ```
 
-Code: [MIT](https://github.com/YOUR_GITHUB_USER/supermimic-repro/blob/main/LICENSE) · weights: research use, see [weights/README.md](https://github.com/YOUR_GITHUB_USER/supermimic-repro/blob/main/weights/README.md).
+Code: [MIT](https://github.com/ChenLiuGen/supermimic-repro/blob/main/LICENSE) · weights: research use, see [weights/README.md](https://github.com/ChenLiuGen/supermimic-repro/blob/main/weights/README.md).
