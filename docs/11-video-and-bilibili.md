@@ -86,7 +86,8 @@ FFMPEG=$(uv run python -c "import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpe
 ### 3.4 封面
 
 - 尺寸 16:9，建议 1920×1080 或 1146×717；
-- 画面：机器人 + 大字标题 + 4 个技能小图；
+- 本仓库已生成 `docs/assets/bilibili_cover.png`（1920×1080）和 `docs/assets/social_preview.png`（1280×640）；
+- 画面：机器人 + 大字标题 + 4 个技能；
 - 工具：PIL/Canva/Figma；不要用论文原图。
 
 ---

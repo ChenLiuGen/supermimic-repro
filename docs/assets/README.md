@@ -7,6 +7,8 @@
 | `combined_actions_poster.png` | Pages `<video poster>` | first motion frame |
 | `combined_actions.json` | reports | per-segment root error + checkpoint |
 | `combined_demo_segments.json` | `render_rollout.py --segments` | 4 segments |
+| `bilibili_cover.png` | Bilibili upload | 1920×1080 cover |
+| `social_preview.png` | GitHub social preview | 1280×640 |
 
 ## Provenance
 
