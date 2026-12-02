@@ -157,6 +157,8 @@ git fetch ../supermimic-repro main:opensource
 ```
 
 > 本文配套的本地仓库就是用「独立 staging repo → fetch 成分支」的方式，保留原 `master` 不动。
+>
+> ⚠️ **只推干净分支**：如果旧 `master` 历史里含 home 路径/个人邮箱/token，**不要** `git push --all`；只推 `opensource`（或把它改名成 `main`）和对应 tag。否则历史里的敏感信息仍然可见。
 
 ### 3.2 提交规范（Conventional Commits）
 
@@ -200,8 +202,9 @@ gh repo create YOUR_GITHUB_USER/supermimic-repro --public --source=. --remote=or
 # 或手动
 git remote add origin https://github.com/YOUR_GITHUB_USER/supermimic-repro.git
 git branch -M main
-git push -u origin main
-git push origin opensource:opensource   # 如果要保留整理分支
+git push -u origin main                 # 只推干净分支
+git push origin v0.1.0                  # 推 tag
+# 不要 git push --all：旧历史可能含 home 路径/邮箱
 ```
 
 **发布前替换占位符**：
@@ -350,7 +353,7 @@ sha256: ...
 4. 版本号：pyproject version / CITATION / tag
 5. 构建产物：policy-only、视频、GIF、benchmark JSON
 6. 写 release notes（模板见 §5.4）
-7. 打 tag：git tag -a v0.1.0 -m "..."; git push origin v0.1.0
+7. 打 tag：git tag -a v0.1.0 -m "..."; git push origin v0.1.0（只推干净分支，不要 --all）
 8. 创建 GitHub Release，上传权重/视频（大文件）
 9. 开 GitHub Pages，检查视频/GIF
 10. 发社区：X/知乎/B站/Reddit/r/robotics；附 1 张 GIF + 1 条命令
